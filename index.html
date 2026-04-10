@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google - Home</title>
+<style>
+body { font-family: Arial, sans-serif; margin:0; background:#fafafa; }
+header { background: url('images/header.jpg') no-repeat center/cover; height:400px; display:flex; align-items:center; justify-content:center; color:white; text-shadow:3px 3px 7px rgba(0,0,0,0.7); }
+header img { width:150px; margin-right:20px; }
+header h1 { font-size:3rem; font-weight:bold; }
+nav { background:#222; padding:15px; text-align:center; }
+nav a { color:white; text-decoration:none; margin:0 18px; font-size:1.1rem; }
+nav a:hover { color:#4285F4; }
+.section { text-align:center; padding:50px 20px; max-width:900px; margin:auto; }
+.section img { width:100%; max-width:250px; border-radius:10px; margin-bottom:15px; }
+.button { padding:12px 25px; font-size:1.1rem; border:none; border-radius:8px; background:#4285F4; color:white; cursor:pointer; transition:0.3s; margin-top:15px; }
+.button:hover { background:#0b66c3; }
+.details { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:25px; margin-top:40px; }
+.detail-box { background:white; padding:20px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.12); }
+.detail-box img { max-width:100px; margin-bottom:10px; }
+footer { background:#222; color:white; text-align:center; padding:20px; margin-top:50px; }
+</style>
+</head>
+<body>
+
+<header>
+<img src="images/logo.png" alt="Google Logo">
+<h1>Welcome to Google</h1>
+</header>
+
+<nav>
+  <a href="#details">Company Details</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div id="details" class="section">
+<h2>Company Overview</h2>
+<div class="details">
+  <div class="detail-box">
+    <img src="images/founded.jpg" alt="Founded">
+    <p><strong>Founded:</strong> September 4, 1998</p>
+  </div>
+  <div class="detail-box">
+    <img src="images/ceo.jpg" alt="CEO">
+    <p><strong>Owner / CEO:</strong> Sundar Pichai</p>
+  </div>
+  <div class="detail-box">
+    <img src="images/location.jpg" alt="Location">
+    <p><strong>Location:</strong> Mountain View, California, USA</p>
+  </div>
+  <div class="detail-box">
+    <img src="images/employees.jpg" alt="Employees">
+    <p><strong>Employees:</strong> 190,000+ (2023)</p>
+  </div>
+  <div class="detail-box">
+    <img src="images/industry.jpg" alt="Industry">
+    <p><strong>Industry:</strong> Technology, Internet, AI, Cloud</p>
+  </div>
+  <div class="detail-box">
+    <img src="images/revenue.jpg" alt="Revenue">
+    <p><strong>Revenue:</strong> $282.8 Billion (2022)</p>
+  </div>
+  <div class="detail-box">
+    <img src="images/mission.jpg" alt="Mission">
+    <p><strong>Mission:</strong> Organize the world’s information & make it accessible</p>
+  </div>
+  <div class="detail-box">
+    <img src="images/products.jpg" alt="Products">
+    <p><strong>Products:</strong> Search, YouTube, Gmail, Maps, Android, Cloud, AI</p>
+  </div>
+</div>
+</div>
+
+<div id="about" class="section">
+  <h2>About Google</h2>
+  <img src="images/about.jpg" alt="About">
+  <p>Google LLC is a global technology company founded by Larry Page and Sergey Brin.</p>
+  <button class="button" onclick="window.location.href='about.html'">Read More</button>
+</div>
+
+<div id="services" class="section">
+  <h2>Services</h2>
+  <img src="images/service1.jpg" alt="Services">
+  <p>Google provides Search, Ads, Cloud, AI, Android, YouTube, Gmail, Maps, and more.</p>
+  <button class="button" onclick="window.location.href='services.html'">Read More</button>
+</div>
+
+<div id="contact" class="section">
+  <h2>Contact</h2>
+  <img src="images/contact.jpg" alt="Contact">
+  <p>Get in touch with Google via email, phone, or visit the headquarters.</p>
+  <button class="button" onclick="window.location.href='contact.html'">Read More</button>
+</div>
+
+<footer>
+© 2026 Google LLC — All Rights Reserved.
+</footer>
+
+</body>
+</html>
